@@ -1,38 +1,23 @@
-# NewTabNote: Transform Your New Tab into an AI-Powered Second Brain
+# NewTabNote
+
+A Chrome extension that replaces the new tab page with a note editor. Write in blocks, type `/` for commands, and keep daily notes. Notes are stored in your browser, not on a server.
+
+**Status:** released. **[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/new-tab-note/emildbpnneonfcanpfnafkphiflbddig)**
 
 ![NewTabNote on a new tab: folders and notes in the sidebar, a checklist open](assets/store/readme-hero.png)
 
-**NewTabNote** replaces your blank new tab page with a professional, block-based editor inspired by Notion and Obsidian. Whether you're capturing quick ideas, managing complex projects, or using AI to summarize your thoughts, NewTabNote is designed for speed, privacy, and productivity.
+## What it does
 
-> 📸 **[See the full visual showcase »](SHOWCASE.md)** — the block editor, slash-command menu, and settings, captured live.
+- **Editor:** headings, lists, tables, code, equations and images. Pasted Markdown becomes blocks.
+- **Organization:** folders, tabs, daily notes and search that tolerates typos.
+- **Optional AI:** summarize or expand notes with OpenAI, Anthropic, Gemini or a local Ollama model, using your own key.
+- **Your data:** export to JSON or Markdown at any time.
 
-## 🚀 Key Features
+**Privacy:** note text leaves your device only when you use an AI provider. Bookmark icons, web images, embedded videos and a one-time search model download also use the network. The [privacy policy](PRIVACY_POLICY.md) lists every request.
 
-### 📝 Advanced Block-Based Editor
-![Slash command block menu](docs/screenshots/02-slash-menu.png)
-- **18 Block Types**: Structured content with headings, tables, code blocks, math equations, and more.
-- **Slash Commands**: Type `/` to instantly access any block type.
-- **Markdown Support**: Paste Markdown headings, lists, and quotes (`#`, `-`, `>`), and they turn into blocks.
-- **Drag & Drop**: Effortlessly reorder your thoughts with a simple handle.
+I designed and built this project, directing AI agents to deliver my design.
 
-### 🤖 Your Personal AI Assistant
-- **Smart Summarization**: Get the gist of long notes in seconds.
-- **Content Expansion**: Let AI help you flesh out ideas and add detail.
-- **Auto-Titling**: Turn it on in Settings, and AI names your untitled notes from what they say.
-- **Multi-Provider Support**: Connect to OpenAI (GPT-4o), Anthropic (Claude 3.5), Google Gemini, or even local models via Ollama.
-
-### 📂 Professional Organization
-- **Unlimited Notes & Folders**: Organize your life without limits.
-- **Fuzzy Search**: Find notes by title, even with a typo, or by the first few words of their text.
-- **Tabbed Interface**: Work on multiple notes simultaneously with a familiar tabbed view.
-- **Daily Notes**: One-click access to your daily journal or scratchpad.
-
-### 🔒 Privacy & Performance First
-- **100% Local Storage**: Your data stays in your browser (IndexedDB). No servers, no tracking.
-- **Offline Ready**: Your notes work without an internet connection. AI features, bookmark icons, web images and videos need one, and so does semantic search the first time it downloads its model.
-- **Export/Import**: Full control over your data with JSON and Markdown export options.
-
----
+[See more screenshots](SHOWCASE.md)
 
 ## 🎨 Customization
 
@@ -47,18 +32,13 @@
 
 ---
 
-## 💡 Why NewTabNote?
-Most "New Tab" extensions are either too simple or cluttered with ads. NewTabNote is built for power users who want a clean, distraction-free environment that feels like a premium desktop app, right inside their browser.
-
----
-
 ## 📥 Installation
 
 ### From Chrome Web Store (Recommended)
 **[Install NewTabNote on the Chrome Web Store](https://chromewebstore.google.com/detail/new-tab-note/emildbpnneonfcanpfnafkphiflbddig)**
 
 ### Manual Installation (Developer Mode)
-1. Download the latest `new-tab-note-vX.X.X.zip` from [Releases](https://github.com/keyurgolani/new-tab-note/releases)
+1. Download the latest `new-tab-note-vX.X.X.zip` from [Releases](https://github.com/keyurgolani/NewTabNote/releases)
 2. Extract the zip file to a permanent location
 3. Open Chrome and navigate to `chrome://extensions/`
 4. Enable **"Developer mode"** in the top right corner
